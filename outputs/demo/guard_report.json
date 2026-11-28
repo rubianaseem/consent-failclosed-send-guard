@@ -1,0 +1,202 @@
+{
+  "as_of": "2026-12-01T09:00:00Z",
+  "blockers": [],
+  "campaign_id": "2026-q4-newsletter-december",
+  "caught_only_by_slice2": 8,
+  "conflicts": 7,
+  "decisions": [
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C101",
+      "final_action": "SEND",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C102",
+      "final_action": "SUPPRESS",
+      "guard_action": "SUPPRESS",
+      "guard_codes": [
+        "GLOBAL_UNSUBSCRIBE"
+      ],
+      "slice1_action": "SUPPRESS",
+      "slice1_code": "GLOBAL_UNSUBSCRIBE"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C103",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "UNRECOGNISED_HARD_BOUNCED"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C104",
+      "final_action": "SUPPRESS",
+      "guard_action": "SUPPRESS",
+      "guard_codes": [
+        "ESP_SUPPRESSED"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C105",
+      "final_action": "SUPPRESS",
+      "guard_action": "SUPPRESS",
+      "guard_codes": [
+        "SALESFORCE_OPT_OUT"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C106",
+      "final_action": "SUPPRESS",
+      "guard_action": "SUPPRESS",
+      "guard_codes": [
+        "SUPPRESSION_LIST"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C107",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "CONSENT_UNRECOGNISED"
+      ],
+      "slice1_action": "HOLD",
+      "slice1_code": "CONSENT_UNKNOWN"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C108",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "UNRECOGNISED_MARKETING_CONTACT"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C109",
+      "final_action": "SEND",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C110",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "UNRECOGNISED_SUBSCRIPTION_STATUS"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C111",
+      "final_action": "SUPPRESS",
+      "guard_action": "SUPPRESS",
+      "guard_codes": [
+        "GLOBAL_UNSUBSCRIBE"
+      ],
+      "slice1_action": "SUPPRESS",
+      "slice1_code": "GLOBAL_UNSUBSCRIBE"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C112",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "NOT_IN_ESP_EXPORT"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C113",
+      "final_action": "HOLDOUT",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C114",
+      "final_action": "SEND",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C115",
+      "final_action": "SEND",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": true,
+      "contact_id": "C116",
+      "final_action": "HOLD",
+      "guard_action": "HOLD",
+      "guard_codes": [
+        "UNRECOGNISED_SUBSCRIPTION_STATUS"
+      ],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C117",
+      "final_action": "SEND",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    },
+    {
+      "caught_only_by_slice2": false,
+      "contact_id": "C118",
+      "final_action": "HOLDOUT",
+      "guard_action": "SEND",
+      "guard_codes": [],
+      "slice1_action": "SEND",
+      "slice1_code": "SEND"
+    }
+  ],
+  "final_counts": {
+    "HOLD": 6,
+    "HOLDOUT": 2,
+    "SEND": 5,
+    "SUPPRESS": 5
+  },
+  "run_id": "fcg_e84c5b310b2e",
+  "slice1_sends": 15,
+  "unknown_values": 5
+}

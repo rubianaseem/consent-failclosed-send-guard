@@ -1,0 +1,24 @@
+{
+  "run_id": "fcg_e84c5b310b2e",
+  "campaign_id": "2026-q4-newsletter-december",
+  "as_of": "2026-12-01T09:00:00Z",
+  "inputs": {
+    "companies": "8c9e2f21c17b2586ca417ab5a0ece789c40ae342a76792aa164a4b7053feac04",
+    "contacts": "ee95b00f79fa914e82404c9187247a6545d317d78cf31d9723305a48f14d7130",
+    "esp": "b5a9f0090329d06c43d4a5f9395403d2be0befcbf13c981cec2cb34520be25fd",
+    "event_attendance": "8b876276916e6e2e14c7ae3c388d176784f57e1d0eea3af7785a34488006c17b",
+    "manifest": "66b4bb239f16e861eff498c33e5551c6621a30e99d820b0dcac95ea022f604a9",
+    "salesforce": "6e565a6cda5f4172157e04c0bb95938344cc2a9fd36bf02421464184248c1fd8",
+    "seed_list": "9943ee4fed6bbffb3f313fc1be2be2359b1f636fa314a3163c16a1b4f93a9917",
+    "send_history": "041631e4711333e484fb05efe91c1e591285c4641114cd73ecde3a2b5de77f3d",
+    "subscriptions": "b8c59efa4afb37a8967b7e431f510bea217efa48624f813570ff9c70f490b3a2",
+    "suppression": "7af83fcd622da2c472a91204bf0599e233d356a7dcf925fe4ea8abd8019df133",
+    "sync": "9a4dbad0a0911da70eb1aec202bef8f5556c4e7ea8057a7f63e62bdf7174c7a1",
+    "brief": "39192d7771690fc2318a4617bb142b5e81eabb07d48a3b420ef1fe85625c9d92",
+    "as_of": "2026-12-01T09:00:00Z",
+    "slice1_run_id": "run_3a693e041e30"
+  },
+  "bundle_sha256": "89f85a5418b25bb877c0138a926b90352defc04fdbc57768fb4091781385db57",
+  "approvable": true,
+  "brief": "/workspace/consent-failclosed-send-guard/briefs/december_newsletter.json"
+}

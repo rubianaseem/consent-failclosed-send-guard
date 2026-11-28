@@ -1,0 +1,24 @@
+row_type,contact_id,email,variant,scheduled_utc,local_send,notes
+seed,,seed-gmail@ops-team.example,A,2026-12-03T09:00:00Z,,seed gmail
+seed,,seed-gmail@ops-team.example,B,2026-12-03T09:00:00Z,,seed gmail
+seed,,seed-outlook@ops-team.example,A,2026-12-03T09:00:00Z,,seed outlook
+seed,,seed-outlook@ops-team.example,B,2026-12-03T09:00:00Z,,seed outlook
+seed,,seed-mobile@ops-team.example,A,2026-12-03T09:00:00Z,,seed ios_mail
+seed,,seed-mobile@ops-team.example,B,2026-12-03T09:00:00Z,,seed ios_mail
+seed,,seed-apple@ops-team.example,A,2026-12-03T09:00:00Z,,seed apple_mail
+seed,,seed-apple@ops-team.example,B,2026-12-03T09:00:00Z,,seed apple_mail
+recipient,C101,amira.khan@brightwave.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C103,priya.shah@brightwave.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C104,tom.reilly@harbourledger.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C105,sofia.marin@copperleaf.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C106,noah.white@tidepool.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C108,owen.price@fernhill.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C109,lena.vogel@ostara.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C110,ravi.patel@brightwave.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C112,felix.wu@tidepool.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C113,zara.ahmed@quarrylane.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C114,ivan.petrov@fernhill.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C115,hana.sato@ostara.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,TZ_FALLBACK_ACCOUNT;TOKEN_FALLBACK:contact.firstname
+recipient,C116,jonas.berg@harbourledger.example,B,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C117,nadia.rahman@brightwave.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,
+recipient,C118,eli.cohen@copperleaf.example,A,2026-12-03T10:00:00Z,2026-12-03 10:00 GMT,

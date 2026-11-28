@@ -1,0 +1,1 @@
+{"fingerprint": "3a693e041e304e9bde829c50edd18f402377712bbe68fca0f2a3d4f2b3eeca44", "value": {"notes": [], "review": [], "spec": {"exclude": [], "include": [{"field": "country", "op": "in", "values": ["GB", "IE"]}, {"field": "persona", "op": "in", "values": ["marketing_ops", "revops"]}], "source": "template", "version": "spec.v1"}, "status": "ok"}}

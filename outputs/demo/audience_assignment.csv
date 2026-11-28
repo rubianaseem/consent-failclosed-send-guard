@@ -1,0 +1,8 @@
+contact_id,arm,assignment_method,p_assigned,selection_logged_at,experiment_id
+C101,treatment,sha256_hash_v1,0.8000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C109,treatment,sha256_hash_v1,0.8000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C113,holdout,sha256_hash_v1,0.2000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C114,treatment,sha256_hash_v1,0.8000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C115,treatment,sha256_hash_v1,0.8000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C117,treatment,sha256_hash_v1,0.8000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1
+C118,holdout,sha256_hash_v1,0.2000,2026-12-01T09:00:00Z,2026-q4-newsletter-december:holdout:sha256_hash_v1

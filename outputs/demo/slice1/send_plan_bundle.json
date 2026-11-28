@@ -1,0 +1,17 @@
+{
+  "blockers": 0,
+  "campaign_id": "2026-q4-newsletter-december",
+  "components": {
+    "audience_spec.json": "7605425a4943754ba14c9ed5d1e9a43abf125492bfac59ca68e6d33e8a0fc6f6",
+    "drafts.json": "cb7a7384d11e0f46dd5bd697a6b07125d193003d73b5cc4e1f204f541455cb5b",
+    "preflight_report.json": "e265a73856bb591f8b9bf65f52c43e49c349370b0cbe1c73c7bc2de23a151369",
+    "review_queue.csv": "c146dd084f784ff270576104277c73f163deb3ae94591e37956a5ff1e502ee8b",
+    "segment.sql": "bb9ed5dc2cbb3b000c1ca41a1ab19b7393b1d6a9906f7c5eb9f86812d17618ce",
+    "send_plan_proposed.csv": "2352af391b7e564a00c5b1ce6d7fbeb573e33a10af922813cf03857e749444e2"
+  },
+  "promoted_event_id": "EV-2026-12-WORKSHOP",
+  "recipients": 15,
+  "run_id": "run_3a693e041e30",
+  "seed_rows": 8,
+  "subscription_type": "Newsletter"
+}

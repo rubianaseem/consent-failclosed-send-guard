@@ -1,0 +1,6 @@
+id,field,raw_value,contacts,rule,instruction_shaped,model_eligible,hint
+U01,consent_basis,double opt-in,1,unrecognised,False,False,
+U02,hard_bounced,5.1.1 user unknown,1,unrecognised,False,True,
+U03,marketing_contact,tbd,1,unrecognised,False,True,
+U04,subscription_status,Abonniert,1,unrecognised,False,True,
+U05,subscription_status,[hidden: instruction-shaped] sha256=f9d2c0fc03ee60df,1,unrecognised,True,False,

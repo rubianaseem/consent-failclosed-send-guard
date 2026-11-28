@@ -1,0 +1,25 @@
+slice 1 would send 15; after the guard SEND 5, HOLDOUT 2, HOLD 6, SUPPRESS 5; caught only by slice 2: 8
+  C103  slice 1 SEND -> HOLD     UNRECOGNISED_HARD_BOUNCED
+  C104  slice 1 SEND -> SUPPRESS ESP_SUPPRESSED
+  C105  slice 1 SEND -> SUPPRESS SALESFORCE_OPT_OUT
+  C106  slice 1 SEND -> SUPPRESS SUPPRESSION_LIST
+  C108  slice 1 SEND -> HOLD     UNRECOGNISED_MARKETING_CONTACT
+  C110  slice 1 SEND -> HOLD     UNRECOGNISED_SUBSCRIPTION_STATUS
+  C112  slice 1 SEND -> HOLD     NOT_IN_ESP_EXPORT
+  C116  slice 1 SEND -> HOLD     UNRECOGNISED_SUBSCRIPTION_STATUS
+  queued U01 consent_basis = 'double opt-in'
+  queued U02 hard_bounced = '5.1.1 user unknown'
+  queued U03 marketing_contact = 'tbd'
+  queued U04 subscription_status = 'Abonniert'
+  queued U05 subscription_status = '[hidden: instruction-shaped] sha256=f9d2c0fc03ee60df'
+bundle sha256 89f85a5418b25bb8... approvable=True
+approve as 'claude' -> refused: 'claude' is an agent, model or service identity and can never approve
+approve without --ack-holds -> refused: confirm you reviewed the held contacts: pass --ack-holds 6 (see review_packet.md)
+approved by Rubia Naseem (ack 6 holds) until 2026-12-02T10:00:00Z
+mock send: 13 accepted, 1 retry after 429 (Retry-After honoured)
+send again: 0 new, 13 skipped as already logged
+lift on this run: refused (TOO_FEW_OBSERVED); descriptive {"audience_rows": 7, "converted": 2, "observed": 5, "unobserved": 2}
+lift on the legacy audience file: refused (CONTAMINATION, METHOD_NOT_RANDOM, SELECTION_NOT_LOGGED); naive would have said -0.25
+send after adding a row to the approved plan -> refused: guarded_send_plan.csv changed or is missing since the bundle was built; approval is void, re-run the plan
+send with an ESP sync that is now 28.5h old -> refused: source sync failed the freshness gate at send time: esp SOURCE_SYNC_STALE; re-export, re-run and re-approve
+audit chains: audit.jsonl ok (19 records), approvals.jsonl ok (1 records), send_log.jsonl ok (13 records)

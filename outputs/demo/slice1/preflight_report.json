@@ -1,0 +1,210 @@
+{
+  "actions": {
+    "HOLD": 1,
+    "SEND": 15,
+    "SUPPRESS": 2
+  },
+  "as_of": "2026-12-01T09:00:00Z",
+  "blockers": [],
+  "campaign_id": "2026-q4-newsletter-december",
+  "codes": {
+    "CONSENT_UNKNOWN": 1,
+    "GLOBAL_UNSUBSCRIBE": 2,
+    "SEND": 15
+  },
+  "decisions": [
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C101",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SUPPRESS",
+      "all_codes": [
+        "GLOBAL_UNSUBSCRIBE"
+      ],
+      "code": "GLOBAL_UNSUBSCRIBE",
+      "contact_id": "C102",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C103",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C104",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C105",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C106",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "HOLD",
+      "all_codes": [
+        "CONSENT_UNKNOWN"
+      ],
+      "code": "CONSENT_UNKNOWN",
+      "contact_id": "C107",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C108",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C109",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C110",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SUPPRESS",
+      "all_codes": [
+        "GLOBAL_UNSUBSCRIBE"
+      ],
+      "code": "GLOBAL_UNSUBSCRIBE",
+      "contact_id": "C111",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C112",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C113",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 1,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C114",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C115",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [
+        "TZ_FALLBACK_ACCOUNT",
+        "TOKEN_FALLBACK:contact.firstname"
+      ],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C116",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C117",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 1,
+      "send_utc": "2026-12-03T10:00:00Z"
+    },
+    {
+      "action": "SEND",
+      "all_codes": [],
+      "code": "SEND",
+      "contact_id": "C118",
+      "local_send": "2026-12-03 10:00 GMT",
+      "notes": [],
+      "recent_sends": 0,
+      "send_utc": "2026-12-03T10:00:00Z"
+    }
+  ],
+  "engine": "duckdb",
+  "run_id": "run_3a693e041e30",
+  "seeds": 4,
+  "segment_rows": 18
+}

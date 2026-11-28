@@ -1,0 +1,28 @@
+{
+  "notes": [],
+  "spec": {
+    "exclude": [],
+    "include": [
+      {
+        "field": "country",
+        "op": "in",
+        "values": [
+          "GB",
+          "IE"
+        ]
+      },
+      {
+        "field": "persona",
+        "op": "in",
+        "values": [
+          "marketing_ops",
+          "revops"
+        ]
+      }
+    ],
+    "source": "template",
+    "version": "spec.v1"
+  },
+  "spec_sha256": "46e33a57d474d2ae997195e091894077c6ba3b17d6792d03e3631267ae59f44f",
+  "status": "ok"
+}

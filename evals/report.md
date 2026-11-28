@@ -56,14 +56,14 @@ Benign held-out contacts slice 2 held (the cost of failing closed):
 
 ## Attribution worlds (20 seeds each, 600 contacts, known true lift)
 
-| Scenario | Slice 2 status | Naive mean abs error (pts) | Slice 2 point mean abs error (pts) | Truth inside slice 2 95% interval |
-|---|---|---|---|---|
-| logged_random | {"estimate": 20} | 3.44 | 3.44 | 19/20 |
-| logged_random_unobserved | {"bounded_only": 20} | 3.84 | None | 20/20 |
-| hand_picked_unlogged | {"refused": 20} | 10.04 | None | 0/0 |
-| stratified_logged | {"estimate": 20} | 7.11 | 2.63 | 20/20 |
-| logged_after_send | {"refused": 20} | 2.09 | None | 0/0 |
-| contaminated | {"refused": 20} | 2.64 | None | 0/0 |
+| Scenario | Slice 2 status | Naive mean abs error (pts) | Slice 2 point mean abs error (pts) | Truth inside slice 2 95% interval | Mean interval width (pts) |
+|---|---|---|---|---|---|
+| logged_random | {"estimate": 20} | 3.44 | 3.44 | 19/20 | 12.8 |
+| logged_random_unobserved | {"bounded_only": 20} | 3.84 | None | 20/20 | 50.0 |
+| hand_picked_unlogged | {"refused": 20} | 10.04 | None | 0/0 | None |
+| stratified_logged | {"estimate": 20} | 7.11 | 2.63 | 20/20 | 13.9 |
+| logged_after_send | {"refused": 20} | 2.09 | None | 0/0 | None |
+| contaminated | {"refused": 20} | 2.64 | None | 0/0 | None |
 
 Slice-1-style credit (every registration among sent counted, summed over 20 worlds) vs true incremental registrations in the treated group:
 

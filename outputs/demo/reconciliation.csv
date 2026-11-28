@@ -1,0 +1,8 @@
+contact_id,allow_source,allow_field,block_codes,allow_is_newer,resolution
+C102,esp,esp_status,GLOBAL_UNSUBSCRIBE,True,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C104,crm,subscription_status,ESP_SUPPRESSED,False,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C104,salesforce,sf_opt_out,ESP_SUPPRESSED,False,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C105,crm,subscription_status,SALESFORCE_OPT_OUT,False,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C105,esp,esp_status,SALESFORCE_OPT_OUT,False,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C106,esp,esp_status,SUPPRESSION_LIST,False,SUPPRESS: an opt-out is sticky; a newer allow does not lift it
+C111,esp,esp_status,GLOBAL_UNSUBSCRIBE,True,SUPPRESS: an opt-out is sticky; a newer allow does not lift it

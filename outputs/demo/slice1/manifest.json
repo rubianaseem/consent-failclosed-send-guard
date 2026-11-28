@@ -1,0 +1,34 @@
+{
+  "run_id": "run_3a693e041e30",
+  "campaign_id": "2026-q4-newsletter-december",
+  "as_of": "2026-12-01T09:00:00Z",
+  "exported_at": "2026-12-01T07:00:00Z",
+  "inputs": {
+    "files": {
+      "brief": "39192d7771690fc2318a4617bb142b5e81eabb07d48a3b420ef1fe85625c9d92",
+      "companies": "8c9e2f21c17b2586ca417ab5a0ece789c40ae342a76792aa164a4b7053feac04",
+      "contacts": "ee95b00f79fa914e82404c9187247a6545d317d78cf31d9723305a48f14d7130",
+      "event_attendance": "8b876276916e6e2e14c7ae3c388d176784f57e1d0eea3af7785a34488006c17b",
+      "manifest": "66b4bb239f16e861eff498c33e5551c6621a30e99d820b0dcac95ea022f604a9",
+      "seed_list": "9943ee4fed6bbffb3f313fc1be2be2359b1f636fa314a3163c16a1b4f93a9917",
+      "send_history": "041631e4711333e484fb05efe91c1e591285c4641114cd73ecde3a2b5de77f3d",
+      "subscriptions": "b8c59efa4afb37a8967b7e431f510bea217efa48624f813570ff9c70f490b3a2",
+      "suppression": "7af83fcd622da2c472a91204bf0599e233d356a7dcf925fe4ea8abd8019df133",
+      "config/approvers.json": "d872a9e4c85125fc85abb8342b1288ad1efa53454b3a07cfc91dcad5dc94e2b3",
+      "config/flag_values.json": "c3c7f51e47ea064aa2c2b2e442d4719fb059237c2d32f0e10b841a00aa31eef1",
+      "config/holdout.json": "61ab70a799183ff46323a47bfc05d3009f7fee08b3aa12e07f0d71f8c68dab6f",
+      "config/policy.json": "1ac8a1f5897374294befe2a4c1075c601a4539c533b70401bed181860a720b5b",
+      "config/schema.json": "ad9c95988ccb976daa59dde61a87df6d20052e0519e4ce3f26a2e9409b7cee10",
+      "config/sources.json": "5a824308446d25479776cabd7ab2ccca43b169dd39023266e9b86af0c2734fad",
+      "config/vocabulary.json": "b17472228e307083c14e8731e70e2e79ea30586ccdc1be04e02dc06ae51c5dd1"
+    },
+    "as_of": "2026-12-01T09:00:00Z",
+    "engine": "duckdb"
+  },
+  "artifacts": {
+    "send_plan_bundle.json": {
+      "sha256": "42e3e01590739e69fadeb3ee5a78d832df4d87d3a516692e319e30a48eca1b67",
+      "approvable": true
+    }
+  }
+}

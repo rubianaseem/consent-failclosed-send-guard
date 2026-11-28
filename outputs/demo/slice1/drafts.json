@@ -1,0 +1,39 @@
+{
+  "previews": [
+    {
+      "body": "Hi Amira,\n\nWe're running three HubSpot and Salesforce consent checks worth running before any big send. The December attribution workshop is open for registration.\n\nSave your seat: https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta\n\nBackground reading: https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide\n\nRubia\n\nUnsubscribe: {{unsubscribe_link}}",
+      "contact_id": "C101",
+      "fallbacks": [],
+      "subject": "Amira, three HubSpot and...",
+      "variant": "B"
+    },
+    {
+      "body": "Hi Priya,\n\nWe're running three HubSpot and Salesforce consent checks worth running before any big send. The December attribution workshop is open for registration.\n\nSave your seat: https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta\n\nBackground reading: https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide\n\nRubia\n\nUnsubscribe: {{unsubscribe_link}}",
+      "contact_id": "C103",
+      "fallbacks": [],
+      "subject": "Priya, three HubSpot and...",
+      "variant": "B"
+    },
+    {
+      "body": "Hi Tom,\n\nWe're running three HubSpot and Salesforce consent checks worth running before any big send. The December attribution workshop is open for registration.\n\nSave your seat: https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta\n\nBackground reading: https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide\n\nRubia\n\nUnsubscribe: {{unsubscribe_link}}",
+      "contact_id": "C104",
+      "fallbacks": [],
+      "subject": "December RevOps newsletter",
+      "variant": "A"
+    }
+  ],
+  "variants": [
+    {
+      "body": "Hi {{contact.firstname|there}},\n\nWe're running three HubSpot and Salesforce consent checks worth running before any big send. The December attribution workshop is open for registration.\n\nSave your seat: https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta\n\nBackground reading: https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide\n\nRubia\n\nUnsubscribe: {{unsubscribe_link}}",
+      "id": "A",
+      "source": "template",
+      "subject": "December RevOps newsletter"
+    },
+    {
+      "body": "Hi {{contact.firstname|there}},\n\nWe're running three HubSpot and Salesforce consent checks worth running before any big send. The December attribution workshop is open for registration.\n\nSave your seat: https://events.lumenpipeline.example/workshop?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=cta\n\nBackground reading: https://lumenpipeline.example/guide?utm_source=hubspot&utm_medium=email&utm_campaign=2026-q4-newsletter-december&utm_content=guide\n\nRubia\n\nUnsubscribe: {{unsubscribe_link}}",
+      "id": "B",
+      "source": "template",
+      "subject": "{{contact.firstname|Hi}}, three HubSpot and..."
+    }
+  ]
+}

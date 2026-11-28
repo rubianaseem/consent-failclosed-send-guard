@@ -1,0 +1,36 @@
+{
+  "blockers": [],
+  "bundle_version": "fcg.v1",
+  "campaign_id": "2026-q4-newsletter-december",
+  "held_contacts": 6,
+  "holdout_rows": 2,
+  "recipients": 5,
+  "run_files": {
+    "alias_proposals.json": "f5977268dfb3d37b38b88fd6135bf582b2b11421b0b7b49b96bd334de2bd7e40",
+    "audience_assignment.csv": "afd6f1febc083a17d7e7b077489c0e1f6a6aee7f02a6db4e0e53ac9f84a1a9e2",
+    "guard_report.json": "e5d766326493e024e110013b94bd704d46894b4e3c98e743535987a169532dee",
+    "guarded_send_plan.csv": "e797881a2da57ba65fa13e8f934cee7a02bc2a8c298eff9d301b2aca91fb6516",
+    "reconciliation.csv": "a96b9a0751bd81d77388e0dd3e4d95bbac3e79a9db46301bc6c155d653ab3861",
+    "review_packet.md": "eb5694b5848c1776a484bf4666466f0a078386e1cd7b4ad0f780ba58d6c59a0d",
+    "slice1/send_plan_bundle.json": "42e3e01590739e69fadeb3ee5a78d832df4d87d3a516692e319e30a48eca1b67",
+    "unknown_values.csv": "51a496b931605235316869483572d0e8d75bd9559c283580efd60812b52ec639"
+  },
+  "run_id": "fcg_e84c5b310b2e",
+  "seed_rows": 8,
+  "source_files": {
+    "config/approvers.json": "d872a9e4c85125fc85abb8342b1288ad1efa53454b3a07cfc91dcad5dc94e2b3",
+    "config/flag_values.json": "c3c7f51e47ea064aa2c2b2e442d4719fb059237c2d32f0e10b841a00aa31eef1",
+    "config/holdout.json": "61ab70a799183ff46323a47bfc05d3009f7fee08b3aa12e07f0d71f8c68dab6f",
+    "config/policy.json": "1ac8a1f5897374294befe2a4c1075c601a4539c533b70401bed181860a720b5b",
+    "config/sources.json": "5a824308446d25479776cabd7ab2ccca43b169dd39023266e9b86af0c2734fad",
+    "cpo/preflight.py": "b826cf0ff0d949d3b9a02b1d8c9868063472ab6f46a232298882a061a653ec94",
+    "fcg/approval.py": "f9ceea0aff2af7d05868725eb7270a1a9e84e965fad61c0caa98a93c1b0ee09a",
+    "fcg/guard.py": "f51d433787c658a44f02de0863c16d59d739b4d0c7f6eee073a918e91e50ac03",
+    "fcg/holdout.py": "eb55e23bc33886dec9fd3f1df3ed5984aa1a8c83ad66259be4b98df95b8c6d57",
+    "fcg/lift.py": "19900aab1605c2bfa65b88c1c6aeaad787010fc4b8f69582c88f4d911fb21b2f",
+    "fcg/pipeline.py": "37d706084711f94c19a6c76ba758ca9e89e7d011c51ed201dceebf4988fcb313",
+    "fcg/proposals.py": "851924ae8046a296587633d195b0606dd1fe1a41a21227499ef788f9a6bc64c8",
+    "fcg/sender.py": "58fce893338fd7dfa8a03d2c3d3ceca0e31add127929c3e001e1e72ee9757672",
+    "fcg/values.py": "ee682f00f13ed1155e33ce8863ed2358f7a4e95d566c27e4f410bc51a2b38b3d"
+  }
+}

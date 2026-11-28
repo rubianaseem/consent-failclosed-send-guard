@@ -1,0 +1,6 @@
+item_type,ref,code,detail,suggested_action
+recipient_hold,C107,CONSENT_UNKNOWN,CONSENT_UNKNOWN,Check the record in your CRM; fix the field or leave the contact out. The agent never changes it.
+review_flag,drafts.json,TOKEN_FALLBACK_USED,1 recipients get a fallback value,Read before approving.
+review_flag,send_plan_proposed.csv,TZ_FALLBACK_ACCOUNT,1 recipients have no time zone and use Europe/London,Read before approving.
+data_quality,companies:CO05,EMPLOYEES_UNPARSEABLE_OR_BLANK,,Fix at source if it matters for this send.
+data_quality,send_history:C117,SENT_AT_UNPARSEABLE_COUNTED_CONSERVATIVELY,,Fix at source if it matters for this send.
