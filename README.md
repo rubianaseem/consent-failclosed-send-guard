@@ -1,3 +1,5 @@
+This project now lives in [campaign-preflight-and-send-control](https://github.com/rubianaseem/campaign-preflight-and-send-control/tree/main/02-consent-failclosed-send-guard). This repository is archived and kept for history.
+
 # Consent Fail-Closed Send Guard
 
 **Holds every consent, unsubscribe, bounce and subscription value it does not recognise, reconciles opt-outs across CRM, ESP and Salesforce exports, blocks sends on stale syncs, and refuses to report campaign lift unless the holdout was logged.**
